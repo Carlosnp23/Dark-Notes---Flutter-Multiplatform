@@ -1,0 +1,4 @@
+windows/** linguist-vendored
+macos/** linguist-vendored
+linux/** linguist-vendored
+build/** linguist-vendored
